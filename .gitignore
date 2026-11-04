@@ -15,3 +15,7 @@ AzuriteConfig
 
 # macOS
 .DS_Store
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.*
