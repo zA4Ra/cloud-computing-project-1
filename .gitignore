@@ -19,3 +19,29 @@ frontend/node_modules/
 frontend/dist/
 frontend/.env
 frontend/.env.*
+
+# Secrets and environment settings
+local.settings.json
+.env
+.env.*
+
+# User databases
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Local Azure storage
+azurite-data/
+
+# Frontend
+node_modules/
+dist/
+
+# macOS
+.DS_Store
