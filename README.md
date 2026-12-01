@@ -1,62 +1,29 @@
 # Cloud-Native Diet Analysis Dashboard
 
-## Project Overview
+## Phase 3 
 
-This project is part of our Cloud Computing coursework and builds upon the work completed in Phase 1.
 
-In Phase 1, we developed a Python-based data analysis solution using Azure Functions and Azurite Blob Storage to process the Diets Dataset.
+### Individual Contributions
 
-In Phase 2, we will migrate our solution to Microsoft Azure and develop an interactive web dashboard to display nutritional data insights.
+- Backend development using Python and Azure Functions.
+- Automatic data cleaning and dataset change detection.
+- Performance optimization through cached results.
+- Frontend development using React.
+- Recipe searching, diet filtering and pagination.
+- Email and password authentication.
+- GitHub OAuth integration.
+- JWT-based API authorization.
+- SQLCipher database encryption and bcrypt password hashing.
+- System integration and functionality testing.
+- Technical documentation and presentation preparation.
+- GitHub repository management.
 
-## Project Objectives
+### Development and Deployment Status
 
-- Deploy an Azure Function to Microsoft Azure.
-- Store and retrieve the Diets Dataset using Azure Blob Storage.
-- Develop a web-based dashboard with at least three data visualizations.
-- Connect the frontend dashboard to the Azure Function API.
-- Implement interactive features such as filters and refresh buttons.
-- Deploy the dashboard using Azure Static Web Apps or Azure App Service.
+All Phase 3 features were implemented and tested locally using Azure Functions Core Tools and Azurite.
 
-## Technologies
+Live Azure deployment remains unresolved due to subscription and deployment authorization issues.
 
-| Technology | Purpose |
-|---|---|
-| Python | Data processing and analysis |
-| Azure Functions | Serverless backend |
-| Azure Blob Storage | Cloud dataset storage |
-| React / JavaScript | Frontend dashboard |
-| Chart.js / Recharts | Data visualization |
-| Azure Static Web Apps | Frontend hosting |
-| GitHub | Version control and collaboration |
+### Contribution Statement
 
-*Frontend technologies will be finalized during development.*
-
-## Team Responsibilities
-
-### Member 1 – Azure Cloud & Backend
-- Configure Azure resources.
-- Upload the dataset to Azure Blob Storage.
-- Deploy the Azure Function.
-- Test the API endpoint.
-
-### Member 2 – Frontend Dashboard
-- Develop the dashboard interface.
-- Implement three data visualizations.
-- Add interactive controls.
-- Deploy the frontend application.
-
-### Member 3 – Integration, Testing & Documentation
-- Connect the frontend to the Azure Function.
-- Test functionality and API integration.
-- Prepare the architecture diagram.
-- Document the project and deployment process.
-
-## Project Status
-
-**Phase 1:** Completed
-
-**Phase 2:** In Progress
-
-## Documentation
-
-The final documentation will include the cloud architecture, Azure services used, implementation process, testing results, screenshots, and challenges encountered.
+Phases 1 and 2 were group-based projects. However, all Phase 3 enhancements, development, testing and documentation were completed independently by Zaara.
